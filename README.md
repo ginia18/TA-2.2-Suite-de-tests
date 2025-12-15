@@ -6,5 +6,5 @@ Incluye:
 - Reporte en PDF
 
 Para ejecutar:
-javac *.java
-java -ea Main
+- javac *.java
+- java -ea Main
